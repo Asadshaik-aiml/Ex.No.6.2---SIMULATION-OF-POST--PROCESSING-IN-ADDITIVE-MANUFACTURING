@@ -46,9 +46,14 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
+<img width="792" height="435" alt="Screenshot 2026-12-11 215754" src="https://github.com/user-attachments/assets/db800c7d-03a9-4156-afb4-99717cb75199" />
 
-### Name:
-### Register Number:
+<img width="787" height="432" alt="Screenshot 2026-12-11 215817" src="https://github.com/user-attachments/assets/35f041de-49db-4333-98f2-600c692f0dd8" />
+
+<img width="787" height="427" alt="Screenshot 2026-12-11 215832" src="https://github.com/user-attachments/assets/bce7299e-2475-42b6-974c-9d2435fb80f9" />
+
+### Name: SHAIK ASAD
+### Register Number: 26008389
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
